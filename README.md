@@ -10,7 +10,7 @@ The objective is to analyze raw data, identify meaningful patterns, extract insi
 
 🚀 How to Run
 
-1. Clone this repository:
+1. Clone this repository:https://github.com/nandeshwarharshad/customer_analysis
    
    git clone https:
 
