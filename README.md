@@ -94,29 +94,6 @@ Add your Power BI dashboard screenshot here.
 - Learned to communicate analytical findings through reports and presentations.
 - Explored AI tools to support presentation development.
 
-🚀 How to Run
-
-1. Clone this repository:
-   
-   git clone https://github.com/YourUsername/YourRepositoryName.git
-
-2. Navigate to the project folder:
-   
-   cd YourRepositoryName
-
-3. Install the required Python libraries:
-   
-   pip install pandas numpy matplotlib seaborn jupyter
-
-4. Open Jupyter Notebook:
-   
-   jupyter notebook
-
-5. Open the Python notebook and run the cells step by step.
-
-6. Import the cleaned dataset into PostgreSQL and execute the provided SQL queries.
-
-7. Open the ".pbix" file using Power BI Desktop to explore the dashboard.
 
 📁 Project Structure
 
